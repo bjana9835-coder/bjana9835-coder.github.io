@@ -1,0 +1,9 @@
+{
+  "name": "LUDO ADDA PRO",
+  "short_name": "LudoAddaPro",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#08142c",
+  "theme_color": "#08142c",
+  "orientation": "portrait"
+}
